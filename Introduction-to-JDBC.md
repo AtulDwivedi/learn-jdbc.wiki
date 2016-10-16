@@ -3,3 +3,21 @@ JDBC stands for **Java Database Connectivity**. Java provides JDBC API as a part
 1. Establishing connection with data source  
 2. Executing queries to the database  
 3. Retrieve and process result received from database as a result of query execution in step 2  
+
+### Basic code snippet to perform above mentioned steps  
+    public void connectToAndQueryDatabase(String username, String password) {
+
+    Connection con = DriverManager.getConnection(
+                         "jdbc:myDriver:myDatabase",
+                         username,
+                         password);
+
+    Statement stmt = con.createStatement();
+    ResultSet rs = stmt.executeQuery("SELECT a, b, c FROM Table1");
+
+    while (rs.next()) {
+        int x = rs.getInt("a");
+        String s = rs.getString("b");
+        float f = rs.getFloat("c");
+    }
+    }
