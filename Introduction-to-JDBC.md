@@ -1,0 +1,1 @@
+JDBC stands for **Java Database Connectivity**.
