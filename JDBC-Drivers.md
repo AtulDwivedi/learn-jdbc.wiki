@@ -5,4 +5,4 @@ There are mainly four types of JDBC Drivers.
 4. Type-4 Driver  
 
 ## Type-1 Driver: JDBCD-ODBC Bridge Driver  
-![Type-1 Driver](https://docs.google.com/drawings/d/15HfrbRzpjtftI4RtpJA-E9mHZ7EwVQjzpW5t8Y64ivY/pub?w=911&amp;h=601)
+![Type-1 Driver](https://docs.google.com/drawings/d/15HfrbRzpjtftI4RtpJA-E9mHZ7EwVQjzpW5t8Y64ivY/pub?w=920&amp;h=601)
