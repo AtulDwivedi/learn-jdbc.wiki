@@ -1,1 +1,1 @@
-JDBC stands for **Java Database Connectivity**.
+JDBC stands for **Java Database Connectivity**. Java provides JDBC API as a part of it's JSE implementation. The JDBC API is a Java API that can access any kind of tabular data, especially data stored in a **Relational Database**.
