@@ -1,1 +1,1 @@
-[Atul Dwivedi](http://atulmdwivedi.blogspot.in/p/home.html)
+by [Atul Dwivedi](http://atulmdwivedi.blogspot.in/p/home.html) Copyright &copy; 2016
