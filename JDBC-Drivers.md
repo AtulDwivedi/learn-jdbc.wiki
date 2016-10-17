@@ -26,4 +26,10 @@ There are mainly four types of JDBC Drivers.
 Type-1 driver should not be used in production environment and with auto-installation applications likes Applets.
 
 ## Type-2 Driver: Java to Native API(Partly Java Driver)  
-![Type-1 Driver](https://docs.google.com/drawings/d/1fnB9xRiM1Cb8NYLaC9QwujQmKaGNhu1uvS3eRGwudFs/pub?w=960&amp;h=720)  
+![Type-1 Driver](https://docs.google.com/drawings/d/1fnB9xRiM1Cb8NYLaC9QwujQmKaGNhu1uvS3eRGwudFs/pub?w=960&amp;h=720)
+
+## Type-3 Driver: Java to Network Protocol(Pure Java Driver)  
+![Type-1 Driver](https://docs.google.com/drawings/d/1nZ9hPOQZeH9Isd2UjNBiiEfUwbrHDYLkHfF1n5oQVI4/pub?w=960&amp;h=720)
+
+## Type-4 Driver: Java to Database Protocol(Pure Java Driver)  
+![Type-1 Driver](https://docs.google.com/drawings/d/1fW3nuZnUjPMtNhFIHb094nwtSQOhB3Izvo6x6U2JyEk/pub?w=960&amp;h=720)  
