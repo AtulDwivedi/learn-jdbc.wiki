@@ -1,11 +1,29 @@
 There are mainly four types of JDBC Drivers.  
-1. [Type-1 Driver](https://docs.google.com/drawings/d/15HfrbRzpjtftI4RtpJA-E9mHZ7EwVQjzpW5t8Y64ivY): **JDBC-ODBC Bridge Driver**  
-2. Type-2 Driver  
+1. [Type-1 Driver](https://github.com/AtulDwivedi/LearnJDBC/wiki/JDBC-Drivers#type-1-driver-jdbcd-odbc-bridge-driver): **JDBC-ODBC Bridge Driver**  
+2. [Type-2 Driver](https://github.com/AtulDwivedi/LearnJDBC/wiki/JDBC-Drivers#type-2-driver-java-to-native-apipartially-java-driver): **Partly Java Driver**    
 3. Type-3 Driver  
 4. Type-4 Driver  
 
 ## Type-1 Driver: JDBCD-ODBC Bridge Driver  
+* Type-1 Driver acts as bridge between JDBC and other database connectivity mechanism like ODBC.
+* Type-1 Driver example is Sun JDBC-ODBC bridge driver
+* This driver converts JDBC calls into ODBC calls and redirects the request to ODBC driver
+* ODBC uses SP(Stored Procedure) APIs to make DBMS specific call  
+
 ![Type-1 Driver](https://docs.google.com/drawings/d/15HfrbRzpjtftI4RtpJA-E9mHZ7EwVQjzpW5t8Y64ivY/pub?w=920&amp;h=601)  
 
-## Type-2 Driver: Java to Native API(Partially Java Driver)  
+**Advantages**  
+* Signle driver implementation for different databases
+* Vendor independent driver
+* Supports all databases supported by the ODBC driver  
+
+**Disadvantages**  
+* Slow execution speed due to large number od calls and translations
+* Fully dependent on ODBC driver
+* ODBC client library installed at client machine  
+
+**Note**  
+Type-1 driver should not be used in production environment and with auto-installation applications likes Applets.
+
+## Type-2 Driver: Java to Native API(Partly Java Driver)  
 ![Type-1 Driver](https://docs.google.com/drawings/d/1fnB9xRiM1Cb8NYLaC9QwujQmKaGNhu1uvS3eRGwudFs/pub?w=960&amp;h=720)  
