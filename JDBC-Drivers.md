@@ -42,7 +42,25 @@ Type-1 driver should not be used in production environment and with auto-install
 * Increase the cost of application in case it runs on different platforms
 
 ## Type-3 Driver: Java to Network Protocol(Pure Java Driver)  
+
+* Type-3 Driver converts JDBC calls into middleware server specific calls
+* Driver communicates with middleware over a socket
+* Middleware converts these calls into database specific calls
+* These type of drivers also known as net-protocol drivers
+* Example: IDS Driver, WebLogic RMI Driver
 ![Type-1 Driver](https://docs.google.com/drawings/d/1nZ9hPOQZeH9Isd2UjNBiiEfUwbrHDYLkHfF1n5oQVI4/pub?w=960&amp;h=720)
+
+**Advantages**
+* Additional features like Pool Management, performance improvement and connection availability
+* It is auto downloadable so best suits for Applets
+* No native library needed to be installed in client machine
+* Database independent, middleware takes care of converting calls to DB specific calls
+* Database details are not required at client side because it is available at middleware server
+* Easy to switch among databases, without changing client side driver classes
+
+**Disadvantages**
+* Performes task slowly because network call is involved
+* Cost of middleware server is more
 
 ## Type-4 Driver: Java to Database Protocol(Pure Java Driver)  
 ![Type-1 Driver](https://docs.google.com/drawings/d/1fW3nuZnUjPMtNhFIHb094nwtSQOhB3Izvo6x6U2JyEk/pub?w=960&amp;h=720)  
