@@ -6,21 +6,21 @@ There are mainly four types of JDBC Drivers.
 
 ## Type-1 Driver: JDBCD-ODBC Bridge Driver  
 * Type-1 Driver acts as bridge between JDBC and other database connectivity mechanism like ODBC.
-* Type-1 Driver example is Sun JDBC-ODBC bridge driver
+* Type-1 Driver example is Sun **JDBC-ODBC bridge driver**(in sun.jdbc.odbc package)
 * This driver converts JDBC calls into ODBC calls and redirects the request to ODBC driver
-* ODBC uses SP(Stored Procedure) APIs to make DBMS specific call  
+* ODBC driver uses SP(Stored Procedure) APIs to make DBMS specific call  
 
 ![Type-1 Driver](https://docs.google.com/drawings/d/15HfrbRzpjtftI4RtpJA-E9mHZ7EwVQjzpW5t8Y64ivY/pub?w=920&amp;h=601)  
 
 **Advantages**  
-* Signle driver implementation for different databases
+* Single driver implementation for different databases
 * Vendor independent driver
 * Supports all databases supported by the ODBC driver  
 
 **Disadvantages**  
 * Slow execution speed due to large number od calls and translations
 * Fully dependent on ODBC driver
-* ODBC client library installed at client machine  
+* ODBC client library should be installed at client machine  
 
 **Note**  
 Type-1 driver should not be used in production environment and with auto-installation applications likes Applets.
