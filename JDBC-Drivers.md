@@ -63,4 +63,18 @@ Type-1 driver should not be used in production environment and with auto-install
 * Cost of middleware server is more
 
 ## Type-4 Driver: Java to Database Protocol(Pure Java Driver)  
-![Type-1 Driver](https://docs.google.com/drawings/d/1fW3nuZnUjPMtNhFIHb094nwtSQOhB3Izvo6x6U2JyEk/pub?w=960&amp;h=720)  
+* Type-4 implements the database protocol to interact directly with a database
+* This driver prepares a DBMS specific network message and then communicates with DB server over a socket
+* Type-4 Driver uses DB specific proprietary protocol for communication
+* Generally these type of drivers are implemented by DBMS vendors, since the protocols used are proprietary
+* Example: Oracle Thin driver, WebLogic & Mysqlserver4 for MY SQL server from BEA system
+![Type-1 Driver](https://docs.google.com/drawings/d/1fW3nuZnUjPMtNhFIHb094nwtSQOhB3Izvo6x6U2JyEk/pub?w=960&amp;h=720) 
+
+**Advantages**
+* This is lightweight driver
+* Auto downloadable
+* No native library needed to be installed at client side
+* No middleware server required
+
+**Disadvantages**
+* This uses database specific proprietary protocol so it is vendor dependent 
