@@ -26,7 +26,20 @@ There are mainly four types of JDBC Drivers.
 Type-1 driver should not be used in production environment and with auto-installation applications likes Applets.
 
 ## Type-2 Driver: Java to Native API(Partly Java Driver)  
+* Type-2 Driver converts JDBC calls into database vendor specific native call using JNI
+* These database specific calls then dispatched to db specific native libraries
+* Native libraries sends request to db server by native protocol
+* Example: Weblogic Type-2 Driver by BEA Weblogic
 ![Type-1 Driver](https://docs.google.com/drawings/d/1fnB9xRiM1Cb8NYLaC9QwujQmKaGNhu1uvS3eRGwudFs/pub?w=960&amp;h=720)
+
+**Advantages**
+* Fast processing as compared to Type-1 Driver
+* Contains exclusive feature provided by DB vendor and supported by JDBC specification
+
+**Disadvantages**
+* Native librariesto be installed on client machine
+* Executes DB specific native functions on JVM, aby bug in Type-2 driver might crash the JVM
+* Increase the cost of application in case it runs on different platforms
 
 ## Type-3 Driver: Java to Network Protocol(Pure Java Driver)  
 ![Type-1 Driver](https://docs.google.com/drawings/d/1nZ9hPOQZeH9Isd2UjNBiiEfUwbrHDYLkHfF1n5oQVI4/pub?w=960&amp;h=720)
