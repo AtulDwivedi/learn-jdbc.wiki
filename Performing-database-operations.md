@@ -7,3 +7,30 @@ In order to access database and perform operations using **JDBC API**, you can f
 5. Close the connections
 
 ### Establishing a connection
+**DriverManager** class lets Java Application to connect to a data source. JDBC drivers need to be added before establishing the data base connection. If you are using JDBC 4.0 or later, drivers found within the classpath, will be automatically loaded by `DriverManager` class.
+
+`DriverManager` class provides three ways to connect to the database.
+
+1. `getConnection(String url)` - connects to database pointing to `url`
+2. `getConnection(String url, Properties info)` - connects to database pointing to `url` by using passed properties
+3. `getConnection(String url, String user, String password)` - connects to database pointing to `url`, `user` and `password`
+
+**Note**: 
+
+* All above three methods returns reference to `Connection` type object
+* `DriverManager.getConnection()` throws `SQLException`
+
+Below is the code snippet of how to establsh connection to the database:
+
+    public Connection getConnection() throws SQLException {
+
+		Connection conn = null;
+		String url = "jdbcURL";
+		String user = "username";
+        String password = "password";
+		
+                 conn = DriverManager.getConnection(url, user, password);
+
+		System.out.println("Connected to database");
+		return conn;
+	}
