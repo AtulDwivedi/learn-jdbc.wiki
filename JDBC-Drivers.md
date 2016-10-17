@@ -1,6 +1,6 @@
 There are mainly four types of JDBC Drivers.  
-1. [Type-1 Driver](https://github.com/AtulDwivedi/LearnJDBC/wiki/JDBC-Drivers#type-1-driver-jdbcd-odbc-bridge-driver): **JDBC-ODBC Bridge Driver**  
-2. [Type-2 Driver](https://github.com/AtulDwivedi/LearnJDBC/wiki/JDBC-Drivers#type-2-driver-java-to-native-apipartly-java-driver): **Partly Java Driver**    
+1. [Type-1 Driver](#type-1-driver-jdbcd-odbc-bridge-driver): **JDBC-ODBC Bridge Driver**  
+2. [Type-2 Driver](#type-2-driver-java-to-native-apipartly-java-driver): **Partly Java Driver**    
 3. Type-3 Driver  
 4. Type-4 Driver  
 
