@@ -34,3 +34,8 @@ Below is the code snippet of how to establsh connection to the database:
 		System.out.println("Connected to database");
 		return conn;
 	}
+
+**URL**  
+* A database connection URL is a string that your DBMS JDBC driver uses to connect to a database. 
+* It can contain information such as where to search for the database, the name of the database to connect to, and configuration properties. 
+* The exact syntax of a database connection URL is specified by your DBMS.
