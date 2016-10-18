@@ -82,3 +82,24 @@ There are mainly three methods that helps to execute SQL queries.
 3. `executeUpdate`:  
   * Returns an integer representing the number of rows affected by the SQL statement. 
   * Use this method if you are using INSERT, DELETE, or UPDATE SQL statements.
+
+### Process the result
+`ResultSet` object obtained after executing SQL query contains results returns from the database. You can iterate over result set using cursor pointer. Initially this cursor points before first row, `ResultSet` provides various methods to move the cursor eg: `ResultSet.next()` method.
+
+Below is the code snippet to retrieve and process the result from database:
+
+	try {
+		stmt = con.createStatement();
+
+		rs = stmt.executeQuery("SELECT * FROM LEARN_JDBC");
+		while (rs.next()) {
+		System.out.print(rs.getInt(1));
+		System.out.print(" ");
+		System.out.println(rs.getString(2));
+	}
+        //...
+
+**Note**:
+* This cursor is not database cursor
+
+### Close the connections
