@@ -118,5 +118,18 @@ When you are done with using `ResultSet`, `Statement` and/or `Connection`, call 
     }
 
 **Note**:
-* When you call `Statement.close` method, its `ResultSet` objects are closed.
+* When you call `Statement.close` method, its `ResultSet` objects are closed
+* `ResultSer.close`, `Statement.close` and `Connection.close` throws `SQLException`
+* While calling `close` methods you need to either add `throws SQLException` clause to your method or just surround this code snippet with `try` and `catch` like given below:  
 
+**Catch the SQLException while closing the resources**:  
+
+	finally {
+		if (conn != null) {
+			try {
+				conn.close();
+			} catch (SQLException e) {
+				e.printStackTrace();
+			}
+		}
+	}
