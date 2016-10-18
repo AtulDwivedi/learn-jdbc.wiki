@@ -2,12 +2,17 @@ In order to access database and perform operations using **JDBC API**, you can f
 
 1. [Establishing a connection](#establishing-a-connection)
 2. [Create a statement](#create-a-statement)
-3. Execute the query
-4. Process the result
-5. Close the connections
+3. [Execute the query](#execute-the-query)
+4. [Process the result](#process-the-result)
+5. [Close the connections](#close-the-connections)
 
 ### Establishing a connection
 **DriverManager** class lets Java Application to connect to a data source. JDBC drivers need to be added before establishing the data base connection. If you are using JDBC 4.0 or later, drivers found within the classpath, will be automatically loaded by `DriverManager` class.
+
+**Syntax**:
+
+    Connection conn = DriverManager.getConnection(url, user, password);
+
 
 `DriverManager` class provides three ways to connect to the database.
 
@@ -20,7 +25,7 @@ In order to access database and perform operations using **JDBC API**, you can f
 * All above three methods returns reference to `Connection` type object
 * `DriverManager.getConnection()` throws `SQLException`
 
-Below is the code snippet of how to establsh connection to the database:
+Below is the code snippet of how to establish connection to the database:
 
     public Connection getConnection() throws SQLException {
 
@@ -46,9 +51,9 @@ Below is the code snippet of how to establsh connection to the database:
 ### Create a statement
 A `Statement` is an interface which represents SQL statement. You need connection object to create a `Statement` object. This `Statement` object executes and returns `ResultSet` object, which is a table of data representing a database result set.  
 
-Below code snippet is to create `Statement` object
+**Syntax**:
 
-    stmt = con.createStatement();
+    Statement stmt = con.createStatement();
 
 There are mainly three type of statements:  
 
@@ -59,3 +64,21 @@ There are mainly three type of statements:
 3. `CallableStatement`
   * Extends `PreparedStatement`
   * Used to execute stored procedures that may contain both input and output parameters
+
+### Execute the query
+To execute a query, an `execute` method can be called using `Statement `object.
+
+**Syntax**:
+
+    ResultSet rs = stmt.executeQuery(query);
+
+There are mainly three methods that helps to execute SQL queries.
+
+1. `execute`:  
+  * Returns `true `if the first object that the query returns is a `ResultSet`object. 
+  * Use this method if the query could return one or more `ResultSet` objects. 
+  * Retrieve the `ResultSet` objects returned from the query by repeatedly calling `Statement.getResultSet`.
+2. `executeQuery`: Returns one `ResultSet` object.
+3. `executeUpdate`:  
+  * Returns an integer representing the number of rows affected by the SQL statement. 
+  * Use this method if you are using INSERT, DELETE, or UPDATE SQL statements.
