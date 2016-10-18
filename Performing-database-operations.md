@@ -38,4 +38,7 @@ Below is the code snippet of how to establsh connection to the database:
 **URL**  
 * A database connection URL is a string that your DBMS JDBC driver uses to connect to a database. 
 * It can contain information such as where to search for the database, the name of the database to connect to, and configuration properties. 
-* The exact syntax of a database connection URL is specified by your DBMS.
+* The exact syntax of a database connection URL is specified by your DBMS. Below are the some examples of **URLs**  
+  * MySQL: jdbc:mysql://localhost:3306/  
+  * Java DB: jdbc:derby:testdb;create=true  
+  * H2: jdbc:h2:~/test  
