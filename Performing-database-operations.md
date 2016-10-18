@@ -42,3 +42,20 @@ Below is the code snippet of how to establsh connection to the database:
   * MySQL: jdbc:mysql://localhost:3306/  
   * Java DB: jdbc:derby:testdb;create=true  
   * H2: jdbc:h2:~/test  
+
+### Create a statement
+A `Statement` is an interface which represents SQL statement. You need connection object to create a `Statement` object. This `Statement` object executes and returns `ResultSet` object, which is a table of data representing a database result set.  
+
+Below code snippet is to create `Statement` object
+
+    stmt = con.createStatement();
+
+There are mainly three type of statements:  
+
+1. `Statement`: Used to implement simple SQL statements with no parameters.
+2. `PreparedStatement`
+  * Extends `Statement`
+  * Used for precompiling SQL statements that might contain input parameters
+3. `CallableStatement`
+  * Extends `PreparedStatement`
+  * Used to execute stored procedures that may contain both input and output parameters
