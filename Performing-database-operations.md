@@ -103,3 +103,20 @@ Below is the code snippet to retrieve and process the result from database:
 * This cursor is not database cursor
 
 ### Close the connections
+When you are done with using `ResultSet`, `Statement` and/or `Connection`, call respective `close` method to immediately release the resources it is using.
+
+**Syntax**:
+
+    } finally {
+        if (stmt != null) { stmt.close(); }
+    }
+
+**and**
+
+    } finally {
+        if (conn!= null) { conn.close(); }
+    }
+
+**Note**:
+* When you call `Statement.close` method, its `ResultSet` objects are closed.
+
