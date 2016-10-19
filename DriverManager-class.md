@@ -1,6 +1,6 @@
 * `DriverManager` class acts as basic service for managing a set of JDBC drivers
 * `DriverManager.getConnection` methods returns the `Connection` object to the supplied database
 * `DriverManager` attempts to select an appropriate driver from the set of registered JDBC drivers
-* Driver must be present in the class so that it can be loaded using `Class.forName(driverClassName)`
+* Driver must be present in the classpath so that it can be loaded using `Class.forName(driverClassName)`
 * Since JDBC 4.0, Applications no longer need to explicitly load JDBC drivers using `Class.forName()`
 * Existing programs which currently load JDBC drivers using `Class.forName()` will continue to work without modification
