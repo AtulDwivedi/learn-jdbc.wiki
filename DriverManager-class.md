@@ -7,3 +7,6 @@
 
 ### Commonly used methods of DriverManager class
 
+|Modifier and Type|Method and Description|
+|-----------------|----------------------|
+|static void|registerDriver(Driver driver) Registers the given driver with the DriverManager|
