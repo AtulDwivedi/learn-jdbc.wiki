@@ -4,3 +4,6 @@
 * Driver must be present in the classpath so that it can be loaded using `Class.forName(driverClassName)`
 * Since JDBC 4.0, Applications no longer need to explicitly load JDBC drivers using `Class.forName()`
 * Existing programs which currently load JDBC drivers using `Class.forName()` will continue to work without modification
+
+### Commonly used methods of DriverManager class
+
