@@ -8,19 +8,18 @@ JDBC stands for **Java Database Connectivity**. Java provides JDBC API as a part
 ![JDBC Architecture](https://docs.google.com/drawings/d/1uC0npw7LhF2SubDvbHTiM7Sug5P0Go4aIU0r7hv5NSg/pub?w=920&amp;h=601) 
 
 ### Basic code snippet to perform above mentioned steps  
+```java
     public void connectToAndQueryDatabase(String username, String password) {
+		Connection con = DriverManager.getConnection(
+				"jdbc:myDriver:myDatabase", username, password);
 
-    Connection con = DriverManager.getConnection(
-                         "jdbc:myDriver:myDatabase",
-                         username,
-                         password);
+		Statement stmt = con.createStatement();
+		ResultSet rs = stmt.executeQuery("SELECT a, b, c FROM Table1");
 
-    Statement stmt = con.createStatement();
-    ResultSet rs = stmt.executeQuery("SELECT a, b, c FROM Table1");
-
-    while (rs.next()) {
-        int x = rs.getInt("a");
-        String s = rs.getString("b");
-        float f = rs.getFloat("c");
-    }
-    }
+		while (rs.next()) {
+			int x = rs.getInt("a");
+			String s = rs.getString("b");
+			float f = rs.getFloat("c");
+		}
+	}
+```
