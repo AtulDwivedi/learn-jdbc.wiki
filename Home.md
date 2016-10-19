@@ -8,3 +8,4 @@ See [README](https://github.com/AtulDwivedi/LearnJDBC/blob/master/README.md) for
 3. [Performing database operations](https://github.com/AtulDwivedi/LearnJDBC/wiki/Performing-database-operations)
 4. Learning JDBC API
   * [DriverManager class](https://github.com/AtulDwivedi/LearnJDBC/wiki/DriverManager-class)
+  * [Connection interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Connection-interface)
