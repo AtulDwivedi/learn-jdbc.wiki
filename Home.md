@@ -1,4 +1,6 @@
-Welcome to the **LearnJDBC** wiki!
+## Welcome to the **LearnJDBC** wiki!
+
+See [README](https://github.com/AtulDwivedi/LearnJDBC/blob/master/README.md) for complete setup and installation.
 
 ### Table of contents
 1. [Introduction to JDBC](https://github.com/AtulDwivedi/LearnJDBC/wiki/Introduction-to-JDBC)
