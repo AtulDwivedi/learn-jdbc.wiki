@@ -11,3 +11,7 @@
 |:----------------|:---------------------|
 |`static void`|`registerDriver(Driver driver)`<br /> Registers the given driver with the DriverManager.|
 |`static void`|`deregisterDriver(Driver driver)`<br />Removes the specified driver from the DriverManager's list of registered drivers.|
+|`static Connection`|`getConnection(String url)`<br />Attempts to establish a connection to the given database URL.| 
+|`static Connection`|`getConnection(String url, Properties info)`<br />Attempts to establish a connection to the given database URL.|
+|`static Connection`|`getConnection(String url, String user, String password)'<br />Attempts to establish a connection to the given database URL.|
+
