@@ -9,4 +9,4 @@
 
 |Modifier and Type|Method and Description|
 |-----------------|----------------------|
-|`static void`|`registerDriver(Driver driver)`<br /> Registers the given driver with the DriverManager|
+|`static void`|```java registerDriver(Driver driver)```<br /> Registers the given driver with the DriverManager|
