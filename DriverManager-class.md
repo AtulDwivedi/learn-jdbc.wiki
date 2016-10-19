@@ -15,4 +15,4 @@
 |`static Connection`|`getConnection(String url, Properties info)`<br />Attempts to establish a connection to the given database URL.|
 |`static Connection`|`getConnection(String url, String user, String password)`<br />Attempts to establish a connection to the given database URL.|
 |`static Driver`|`getDriver(String url)`<br />Attempts to locate a driver that understands the given URL.|
-|`static Enumeration<Driver>`|`getDrivers()'<br />Retrieves an Enumeration with all of the currently loaded JDBC drivers to which the current caller has access.|
+|`static Enumeration<Driver>`|`getDrivers()`<br />Retrieves an Enumeration with all of the currently loaded JDBC drivers to which the current caller has access.|
