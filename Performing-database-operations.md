@@ -11,8 +11,9 @@ In order to access database and perform operations using **JDBC API**, you can f
 
 **Syntax**:
 
-    Connection conn = DriverManager.getConnection(url, user, password);
-
+```java
+Connection conn = DriverManager.getConnection(url, user, password);
+```
 
 `DriverManager` class provides three ways to connect to the database.
 
@@ -27,6 +28,7 @@ In order to access database and perform operations using **JDBC API**, you can f
 
 Below is the code snippet of how to establish connection to the database:
 
+```java
     public Connection getConnection() throws SQLException {
 
 		Connection conn = null;
@@ -39,6 +41,7 @@ Below is the code snippet of how to establish connection to the database:
 		System.out.println("Connected to database");
 		return conn;
 	}
+```
 
 **URL**  
 * A database connection URL is a string that your DBMS JDBC driver uses to connect to a database. 
