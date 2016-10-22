@@ -11,3 +11,7 @@
 ### Commonly used methods of Statement interface
 |Modifier and Type|Method and Description|
 |:----------------|:---------------------|
+|`boolean`|`execute(String sql)`<br />Executes the given SQL statement, which may return multiple results.| 
+|`ResultSet`|`executeQuery(String sql)`<br />Executes the given SQL statement, which returns a single ResultSet object.|
+|`int`|`executeUpdate(String sql)`<br />Executes the given SQL statement, which may be an INSERT, UPDATE, or DELETE statement or an SQL statement that returns nothing, such as an SQL DDL statement.|
+|`int[]`|`executeBatch()`<br />Submits a batch of commands to the database for execution and if all commands execute successfully, returns an array of update counts.|
