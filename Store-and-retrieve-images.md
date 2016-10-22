@@ -26,3 +26,12 @@ int i = pstmt.executeUpdate();
   * The data will be read from the stream as needed until end-of-file is reached
 
 ### Retrieve images
+* `ResultSet.getBlob` method returns value of the designated column in the current row as a Blob object in the Java programming language
+* Same can be converted in `byte` array and written as output using `FileOutputStream.write`
+* See below code snippet
+
+```java
+byte barr[] = b.getBytes(1, (int) b.length());
+FileOutputStream fout = new FileOutputStream("fileOutputPath//output.jpg");
+fout.write(barr);
+```
