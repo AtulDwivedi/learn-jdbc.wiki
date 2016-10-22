@@ -6,5 +6,5 @@
 4. Learning JDBC API
   * [DriverManager class](https://github.com/AtulDwivedi/LearnJDBC/wiki/DriverManager-class)
   * [Connection interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Connection-interface)
-  * [Statement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/DriverManager-class)
-  * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/DriverManager-class)
+  * [Statement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Statement-interface)
+  * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSet interface)
