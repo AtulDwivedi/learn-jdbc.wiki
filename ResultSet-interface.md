@@ -58,3 +58,10 @@ rs.moveToInsertRow(); // moves cursor to the insert row
 ### Commonly used methods of ResultSet interface
 |Modifier and Type|Method and Description|
 |:----------------|:---------------------|
+|`int`|`getInt(int columnIndex)`<br />Retrieves the value of the designated column in the current row of this ResultSet object as an int in the Java programming language.|
+|`int`|`getInt(String columnLabel)`<br />Retrieves the value of the designated column in the current row of this ResultSet object as an int in the Java programming language.|
+|`String`|`getString(int columnIndex)`<br />Retrieves the value of the designated column in the current row of this ResultSet object as a String in the Java programming language.|
+|`String`|`getString(String columnLabel)`<br />Retrieves the value of the designated column in the current row of this ResultSet object as a String in the Java programming language.|
+|`boolean`|`next()`<br />Moves the cursor forward one row from its current position.|
+|`boolean`|`previous()`<br />Moves the cursor to the previous row in this ResultSet object.| 
+|`boolean`|`last()`<br />Moves the cursor to the last row in this ResultSet object.|
