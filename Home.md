@@ -12,3 +12,4 @@ See [README](https://github.com/AtulDwivedi/LearnJDBC/blob/master/README.md) for
   * [Statement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Statement-interface)
   * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSet-interface)
 5. [PreparedStatement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/PreparedStatement-interface)
+6. [CallableStatement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/CallableStatement-interface)
