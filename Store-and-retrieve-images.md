@@ -1,3 +1,4 @@
+### Store images
 * Images are stored in database as `BLOB`(i.e. binary large object)
 * Below is the table to create table to save photo with name
 
@@ -23,3 +24,5 @@ int i = pstmt.executeUpdate();
   * Sets the designated parameter to the given input stream, which will have the specified number of bytes. 
   * When a very large binary value is input to a LONGVARBINARY parameter, it may be more practical to send it via a java.io.InputStream object. 
   * The data will be read from the stream as needed until end-of-file is reached
+
+### Retrieve images
