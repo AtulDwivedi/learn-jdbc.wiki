@@ -16,3 +16,5 @@ See [README](https://github.com/AtulDwivedi/LearnJDBC/blob/master/README.md) for
 7. The MetaDeta(data about data)
   * [DatabaseMetaData interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/DatabaseMetaData-interface)
   * [ResultSetMetaData interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSetMetaData-interface)
+8. Dealing with large objects 
+  * [Store and retrieve images](https://github.com/AtulDwivedi/LearnJDBC/wiki/Store-and-retrieve-images)
