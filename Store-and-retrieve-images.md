@@ -1,1 +1,1 @@
-Store and retrieve images
+* Images are stored in database as `BLOB`(i.e. binary large object)
