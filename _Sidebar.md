@@ -10,3 +10,6 @@
   * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSet-interface)
 5. [PreparedStatement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/PreparedStatement-interface)
 6. [CallableStatement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/CallableStatement-interface)
+7. The MetaDeta - data about data
+  * [DatabaseMetaData interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/DatabaseMetaData-interface)
+  * [ResultSetMetaData interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSetMetaData-interface)
