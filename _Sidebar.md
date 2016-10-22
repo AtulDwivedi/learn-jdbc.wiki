@@ -7,4 +7,5 @@
   * [DriverManager class](https://github.com/AtulDwivedi/LearnJDBC/wiki/DriverManager-class)
   * [Connection interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Connection-interface)
   * [Statement interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/Statement-interface)
-  * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSet interface)
+  * [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSet-interface)
+5. [ResultSet interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/PreparedStatement-interface)
