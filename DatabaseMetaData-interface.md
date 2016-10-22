@@ -1,0 +1,1 @@
+DatabaseMetaData interface
