@@ -18,7 +18,7 @@ There are mainly four types of JDBC Drivers.
 * Supports all databases supported by the ODBC driver  
 
 **Disadvantages**  
-* Slow execution speed due to large number od calls and translations
+* Slow execution speed due to large number of calls and translations
 * Fully dependent on ODBC driver
 * ODBC client library should be installed at client machine  
 
