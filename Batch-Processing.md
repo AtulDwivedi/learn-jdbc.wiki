@@ -1,5 +1,10 @@
-There can be requirement where multiple times insert, update or delete operations are needed to be performed with database. In such case hitting database again and again causes database performance bottle neck. To overcome such problems `JDBC API` provides **batch processing** support that allows us to perform related operation all together in one shot.
+### Why
+There can be requirement where multiple times DML i.e. insert, update or delete operations are needed to be performed with database. In such case hitting database again and again to execute queries might cause database performance bottle neck. 
 
+### What
+To overcome such problems `JDBC API` supports **batch processing** that allows us to perform related operation all together in one shot. Means similar type of database operations can be clubbed/grouped to form a batch and that batch can be submitted to database as single command. This helps improving database performance. Batch processing can be carried out on DMLs(insert, update, delete) and/or database queries that returns nothing like DDL commands.
+
+### How
 ### Batch processing in `Statement`
 |Modifier and Type     |Method and Description|
 |:---------------------|:---------------------|
