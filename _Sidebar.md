@@ -15,4 +15,5 @@
   * [ResultSetMetaData interface](https://github.com/AtulDwivedi/LearnJDBC/wiki/ResultSetMetaData-interface)
 8. Dealing with large objects 
   * [Store and retrieve images](https://github.com/AtulDwivedi/LearnJDBC/wiki/Store-and-retrieve-images)
+9. [Batch Processing](https://github.com/AtulDwivedi/LearnJDBC/wiki/Batch-Processing)
 
