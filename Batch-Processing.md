@@ -8,4 +8,7 @@ There can be requirement where multiple times insert, update or delete operation
 |`int[]`|`executeBatch()`<br /> Submits a batch of commands to the database for execution and if all commands execute successfully, returns an array of update counts.|
 |`default long[]`|`executeLargeBatch()`<br /> Submits a batch of commands to the database for execution and if all commands execute successfully, returns an array of update counts.|
 
-### Batch processing in `PreparedStatement` 
+### Batch processing in `PreparedStatement`
+|Modifier and Type     |Method and Description|
+|:---------------------|:---------------------|
+|`void`|`addBatch()`<br /> Adds a set of parameters to this PreparedStatement object's batch of commands.|
