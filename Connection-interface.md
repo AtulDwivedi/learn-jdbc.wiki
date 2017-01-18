@@ -1,7 +1,15 @@
-* A `Connection` object represents a connection with specific database and acts as session for database operations
+* A `Connection` object represents a connection with specific database and acts as session for database operations  
+    `Connection con = DriverManager.getConnection(..);`
 * All SQL statement execution and results are returned within the context of connection
-* The Connection interface is a factory of Statement, PreparedStatement, and DatabaseMetaData i.e. object of Connection can be used to get the object of Statement and DatabaseMetaData. 
-* The Connection interface provide many methods for transaction management like commit(), rollback() etc
+* The Connection interface is a factory of Statement, PreparedStatement and DatabaseMetaData i.e. object of Connection can be used to get the object of Statement, PreparedStatement and DatabaseMetaData.  
+
+    `Stetement stmt = con.createStatement();`  
+    `PreparedStatement stmt = con.prepareStatement(sqlQuery);`  
+    `DatabaseMetaData dbmd = con.getMetaData();`  
+   
+    > Where `con` represents `Connection` object.
+
+* The Connection interface provide many methods for transaction management like `commit()`, `rollback()` etc
 
 ### Commonly used methods of Connection interface
 |Modifier and Type|Method and Description|
