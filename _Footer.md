@@ -1,3 +1,3 @@
-by [Atul Dwivedi](http://atulmdwivedi.blogspot.in/p/home.html) Copyright &copy; 2016
+by [Atul Dwivedi](https://sites.google.com/view/atuldwivedi) Copyright &copy; 2016
 ***
-Any query? Mail to: atul.allcom@gmail.com
+Any query? Mail to: atul.atul16dwivedi@gmail.com
